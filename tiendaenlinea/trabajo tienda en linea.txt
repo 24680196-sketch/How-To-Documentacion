@@ -1,0 +1,17 @@
+Explicación de Herencia
+
+Puedes poner esto:
+
+Herencia
+
+El componente ProductCard fue creado utilizando herencia de la clase Container del framework Flet.
+
+Esto significa que la nueva clase reutiliza todas las propiedades de un contenedor visual como:
+
+tamaño
+color
+bordes redondeados
+sombras
+contenido interno
+
+Gracias a la herencia se puede crear un componente personalizado reutilizable que permite mostrar múltiples productos sin duplicar código.

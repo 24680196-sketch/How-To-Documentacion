@@ -1,0 +1,27 @@
+Diagrama de Clases
+                +---------------------+
+                |       Page          |
+                |      (Flet)         |
+                +----------+----------+
+                           |
+                           |
+                     llama main()
+                           |
+                           |
+                +----------v----------+
+                |        main         |
+                +----------+----------+
+                           |
+                           |
+                crea tarjetas ProductCard
+                           |
+                           |
+                +----------v----------+
+                |     ProductCard     |
+                |  (ft.Container)     |
+                +---------------------+
+                | nombre              |
+                | descripcion         |
+                | precio              |
+                | imagen              |
+                +---------------------+

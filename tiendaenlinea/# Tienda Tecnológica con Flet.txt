@@ -1,0 +1,74 @@
+# Tienda Tecnológica con Flet
+
+## Descripción
+
+Este proyecto consiste en el desarrollo de una aplicación gráfica utilizando el framework Flet en Python.  
+La aplicación muestra un catálogo de productos tecnológicos utilizando componentes visuales reutilizables.
+
+El objetivo del proyecto es aplicar conceptos de:
+
+- Componentes personalizados
+- Reutilización de código
+- Organización modular del software
+- Interfaces gráficas
+
+---
+
+## Tecnologías utilizadas
+
+- Python
+- Flet
+
+---
+
+## Estructura del proyecto
+Proyecto/
+│
+├── main.py
+│
+└── assets/
+├── laptop.png
+├── mouse.png
+├── teclado.png
+├── audifonos.png
+└── monitor.png
+
+---
+
+## Modelo de datos
+
+Los productos se almacenan en una lista de diccionarios que contiene:
+
+- id
+- nombre
+- descripción
+- precio
+- ruta_imagen
+
+---
+
+## Componente reutilizable
+
+Se creó un componente personalizado llamado **ProductCard**, que hereda de la clase **Container** de Flet.
+
+Este componente permite mostrar:
+
+- imagen del producto
+- nombre
+- descripción
+- precio
+- botones de acción
+
+---
+
+## Ejecución del proyecto
+
+Instalar Flet:
+
+Ejecutar la aplicación:
+
+---
+
+## Resultado
+
+La aplicación muestra un catálogo de productos tecnológicos organizados en tarjetas visuales reutilizables.
