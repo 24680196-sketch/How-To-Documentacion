@@ -1,0 +1,20 @@
+# How To: Identificación de partes de una herramienta
+
+## Introducción
+En esta guía se explica cómo identificar las partes principales de una herramienta utilizando una referencia visual. Este procedimiento permite reconocer los componentes importantes y comprender su función.
+
+## Paso 1: Observación de la herramienta
+Primero se observa la herramienta completa para identificar su estructura general.
+
+## Paso 2: Identificación de componentes
+Después se identifican las partes principales, como:
+
+- Botón de seguridad
+- Botón de encendido
+- Protección para las manos
+
+## Paso 3: Análisis de funcionamiento
+Cada componente cumple una función específica para garantizar el uso correcto y seguro de la herramienta.
+
+## Conclusión
+El análisis visual de una herramienta permite comprender mejor su funcionamiento y las medidas de seguridad que incluye.

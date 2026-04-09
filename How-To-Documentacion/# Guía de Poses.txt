@@ -1,0 +1,16 @@
+# Guía de Poses
+
+Esta guía muestra una referencia visual de diferentes posiciones o vistas de un objeto para facilitar su análisis.
+
+## Imagen de referencia
+
+![Guía de poses](imagenes/pose-ejemplo.png)
+
+## Pose 1
+Muestra la primera posición del objeto donde se observa su estructura principal.
+
+## Pose 2
+En esta posición se pueden identificar los botones y elementos de control.
+
+## Pose 3
+La última posición muestra otra perspectiva del objeto para reconocer sus componentes de seguridad.
